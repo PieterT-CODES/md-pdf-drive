@@ -1,0 +1,43 @@
+# md-pdf-drive: LaTeX renderer settings
+# Pandoc uses these variables when converting to PDF via LaTeX
+
+# Page geometry
+geometry:
+  - margin=2cm
+  - a4paper
+
+# Font size (9pt, 10pt, 11pt, 12pt)
+fontsize: 10pt
+
+# Font packages — comment/uncomment to switch
+# Default (Computer Modern) — no package needed, classic academic look
+# mainfont: "Times New Roman"   # needs xelatex
+
+# Line spacing (1 = single, 1.3 = comfortable, 1.5 = relaxed)
+linestretch: 1.2
+
+# Code block settings
+monofont: "Courier New"
+monofontoptions:
+  - Scale=0.8
+
+# Table of contents (true/false)
+toc: false
+
+# Syntax highlighting theme
+# Options: pygments, tango, espresso, zenburn, kate, monochrome, breezedark, haddock
+highlight-style: tango
+
+# Header includes (raw LaTeX)
+header-includes:
+  - \usepackage{fancyhdr}
+  - \pagestyle{fancy}
+  - \fancyhf{}
+  - \rhead{\thepage}
+  - \renewcommand{\headrulewidth}{0.4pt}
+  - \setlength{\parskip}{4pt}
+  - \setlength{\parindent}{0pt}
+  # Prevent code blocks (Shaded env) from splitting across pages
+  - \usepackage{etoolbox}
+  - \BeforeBeginEnvironment{Shaded}{\begin{minipage}{\linewidth}}
+  - \AfterEndEnvironment{Shaded}{\end{minipage}}

@@ -1,0 +1,109 @@
+/* md-pdf-drive: compact print stylesheet */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  max-width: 100%;
+  margin: 0;
+  padding: 12mm 16mm;
+}
+
+/* Headings */
+h1 { font-size: 20px; margin: 0 0 6px 0; padding-bottom: 4px; border-bottom: 2px solid #333; }
+h2 { font-size: 15px; margin: 14px 0 4px 0; padding-bottom: 2px; border-bottom: 1px solid #ccc; }
+h3 { font-size: 12px; margin: 10px 0 3px 0; }
+h4, h5, h6 { font-size: 11px; margin: 8px 0 2px 0; }
+
+/* Paragraphs */
+p { margin: 0 0 6px 0; }
+
+/* Code inline */
+code {
+  font-family: "JetBrains Mono", "Courier New", monospace;
+  font-size: 9.5px;
+  background: #f4f4f4;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  padding: 1px 4px;
+}
+
+/* Code blocks */
+pre {
+  font-family: "JetBrains Mono", "Courier New", monospace;
+  font-size: 9px;
+  line-height: 1.4;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-left: 3px solid #555;
+  border-radius: 3px;
+  padding: 8px 10px;
+  margin: 6px 0 10px 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  /* Prevent splitting across pages */
+  break-inside: avoid;
+  page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
+
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* Lists */
+ul, ol { margin: 4px 0 8px 0; padding-left: 20px; }
+li { margin: 2px 0; }
+li > ul, li > ol { margin: 2px 0; }
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 10px;
+  margin: 8px 0;
+}
+th {
+  background: #333;
+  color: #fff;
+  font-weight: bold;
+  padding: 5px 8px;
+  text-align: left;
+}
+td {
+  padding: 4px 8px;
+  border-bottom: 1px solid #ddd;
+}
+tr:nth-child(even) td { background: #f9f9f9; }
+
+/* Blockquote */
+blockquote {
+  border-left: 3px solid #aaa;
+  margin: 6px 0;
+  padding: 4px 12px;
+  color: #555;
+  font-style: italic;
+}
+
+/* Horizontal rule */
+hr { border: none; border-top: 1px solid #ccc; margin: 10px 0; }
+
+/* Links */
+a { color: #1a5fb4; }
+
+/* Page breaks */
+h1, h2, h3 { page-break-after: avoid; break-after: avoid; }
+pre, table, blockquote {
+  page-break-inside: avoid;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
