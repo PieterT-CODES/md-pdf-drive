@@ -1,5 +1,7 @@
 # md-pdf-drive
 
+![md-pdf-drive](image.png)
+
 ## What this tool does
 
 `md-pdf-drive` converts git-tracked Markdown files in a project to PDF and uploads them to a Google Drive folder named after the project. It runs automatically on every `git commit` via a post-commit hook.
@@ -20,6 +22,12 @@
 - Archiving `README.md`, architecture notes, and decision logs as readable PDFs after each commit
 - Sharing project documentation with people who don't use Markdown editors
 - Maintaining a structured Drive folder of all project docs across a development environment
+
+## Support
+
+If this project helped you:
+
+[![Support](https://img.shields.io/badge/☕_buy_me_coffee-support-black?style=for-the-badge)](https://ko-fi.com/pietertcodes)
 
 ## Installation
 
